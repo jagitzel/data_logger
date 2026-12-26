@@ -12,8 +12,8 @@ then save them to a CSV file and graph them.
 
 ## Progress
 - [x] Blink the LED and Read the button
+- [x] Send "Hello" over UART
 - [ ] Read the sensor
-- [ ] Send readings over UART
 - [ ] Save and graph with Python
 - [ ] Check readings against a multimeter or thermometer
 
@@ -24,10 +24,15 @@ then save them to a CSV file and graph them.
 - If button is low, LED is toggled on and off with 500ms delay as long as button reads low
 - Once released, button shows high and LD2 pin is set low.
 
+
+### Send "Hello" over UART
+- On chip USART2 data transfer was enabled via CubeMX in asynchronous mode
+- PA2 is default TX and PA3 is default RX in my nucleo 
+- "Hello" is a string in C, HAL_UART_TRANSMIT requires a pointer to the data so "Hello" is type cast to be treated as bytes and then sent to the shell console 
+
+![alt text](uart.hello.png)
+
 ### Read the sensor
-
-
-### Send readings over UART
 
 
 ### Save and graph with Python
