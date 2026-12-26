@@ -13,7 +13,7 @@ then save them to a CSV file and graph them.
 ## Progress
 - [x] Blink the LED and Read the button
 - [x] Send "Hello" over UART
-- [ ] Read the sensor
+- [ ] Read the temp sensor on the Nucleo 
 - [ ] Save and graph with Python
 - [ ] Check readings against a multimeter or thermometer
 
@@ -32,7 +32,7 @@ then save them to a CSV file and graph them.
 
 ![alt text](uart.hello.png)
 
-### Read the sensor
+### Read the temp sensor on the Nucleo 
 
 
 ### Save and graph with Python
